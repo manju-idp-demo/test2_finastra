@@ -4,6 +4,6 @@ metadata:
   name: test2_finastra
   description: Scaffolded by Harness IDP finastra_poc
 spec:
-  type: service
+  type: onboarding
   owner: platform-team
   lifecycle: experimental
